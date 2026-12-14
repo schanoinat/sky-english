@@ -1,0 +1,10 @@
+{
+  "name": "Sky English",
+  "short_name": "Sky English",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffe4f0",
+  "theme_color": "#ffd9e9"
+}
